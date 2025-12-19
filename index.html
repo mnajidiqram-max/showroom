@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Iqram Garage — Showroom Mobil Sport</title>
+  <style>
+    :root{
+      --bg:#0b0f13;
+      --card:#0f1720;
+      --accent:#e63946;
+      --muted:#98a0aa;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      --maxwidth:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background: linear-gradient(180deg, #071018 0%, #0b0f13 100%);
+      color:#e6eef3; line-height:1.5;
+      -webkit-font-smoothing:antialiased;
+    }
+    .container{max-width:var(--maxwidth); margin:28px auto; padding:20px;}
+    header.site-header{
+      display:flex; align-items:center; gap:16px; padding:18px;
+      background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.6);
+      margin-bottom:18px;
+    }
+    .logo{
+      width:78px; height:78px; border-radius:12px; background:linear-gradient(135deg,#1f2326,#111417);
+      display:flex; align-items:center; justify-content:center; font-weight:700; color:var(--accent);
+      font-size:20px; box-shadow:inset 0 -6px 18px rgba(0,0,0,0.6);
+    }
+    h1{font-size:22px; margin:0;}
+    p.subtitle{margin:0; color:var(--muted); font-size:13px;}
+
+    nav.navbar{
+      display:flex; gap:12px; margin-top:12px; flex-wrap:wrap;
+    }
+    .nav-link{
+      text-decoration:none; color:#dbe9f5; padding:8px 12px; border-radius:8px;
+      background:transparent; transition:all .15s; font-size:14px;
+    }
+    .nav-link:hover{transform:translateY(-3px); background:var(--glass);}
+
+    .hero{
+      margin-top:18px; padding:18px; border-radius:12px; background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.01));
+      display:grid; grid-template-columns: 1fr 360px; gap:18px; align-items:center;
+    }
+    .hero .intro h2{margin:0 0 8px 0; font-size:20px;}
+    .hero .intro p{margin:0; color:var(--muted);}
+
+    .car-card{
+      border-radius:12px; padding:14px; background:linear-gradient(180deg,#0b1116,#071018); box-shadow:0 8px 30px rgba(0,0,0,0.6);
+      text-align:center;
+    }
+    .car-photo{height:200px; border-radius:10px; background:
+      url('https://via.placeholder.com/640x360?text=Iqram+Garage+Car') center/cover no-repeat;
+      margin-bottom:10px;
+    }
+
+    section{margin-top:18px; padding:16px; border-radius:12px; background:var(--card); box-shadow:0 6px 16px rgba(0,0,0,0.5);}
+    section h3{margin-top:0;}
+    .explain{color:var(--muted); font-size:14px; margin-top:10px;}
+
+    /* Table styling */
+    table{width:100%; border-collapse:collapse; margin-top:12px; font-size:14px;}
+    thead th{background:rgba(255,255,255,0.03); padding:10px; text-align:left; font-weight:600;}
+    tbody td{padding:10px; border-top:1px solid rgba(255,255,255,0.03);}
+    .price{font-weight:700; color:var(--accent);}
+
+    /* Responsive */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr; }
+      .car-card{order: -1}
+      .container{padding:14px;}
+    }
+
+    /* Simple marquee alternative */
+    .marquee-wrap{overflow:hidden; border-radius:8px; background:linear-gradient(90deg, rgba(255,255,255,0.01), rgba(255,255,255,0.005)); padding:8px;}
+    .marquee-alt{
+      display:inline-block; white-space:nowrap; padding-left:100%;
+      animation: marquee 14s linear infinite;
+      font-weight:600;
+    }
+    @keyframes marquee{
+      0%{transform:translateX(0%);} 100%{transform:translateX(-100%);}
+    }
+
+    footer{margin-top:20px; color:var(--muted); font-size:13px; text-align:center;}
+    .note{font-size:13px; color:var(--muted); margin-top:8px;}
+    .controls-row{display:flex; gap:12px; flex-wrap:wrap; align-items:center;}
+    .card-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin-top:12px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="logo" aria-hidden="true">IG</div>
+      <div>
+        <h1>Iqram Garage — Showroom Mobil Sport</h1>
+        <p class="subtitle">Koleksi mobil sport eksklusif — presentasi fitur HTML lanjutan untuk tugas Anda.</p>
+        <nav class="navbar" aria-label="Navigasi utama">
+          <a class="nav-link" href="#beranda">Beranda</a>
+          <a class="nav-link" href="#koleksi">Koleksi</a>
+          <a class="nav-link" href="#multimedia">Audio & Video</a>
+          <a class="nav-link" href="#lokasi">Lokasi</a>
+          <a class="nav-link" href="#kontak">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <div class="hero" id="beranda" role="region" aria-label="Beranda Iqram Garage">
+        <div class="intro">
+          <h2>Selamat datang di Iqram Garage</h2>
+          <p>Showroom mobil sport dengan koleksi eksklusif. Halaman ini menunjukkan penggunaan elemen HTML lanjutan (audio, video, iframe, marquee, tabel, dan navbar) beserta penjelasan singkat tiap bagian.</p>
+
+          <div class="marquee-wrap" style="margin-top:12px;">
+            <!-- Deprecated marquee element (diminta oleh tugas) -->
+            <marquee behavior="scroll" direction="left" scrollamount="6" aria-label="pengumuman berjalan">
+              Promo Bulan Ini: Diskon perawatan 10% untuk semua pembelian — Test drive tersedia setiap Sabtu.
+            </marquee>
+            <div class="note">Catatan: <strong>&lt;marquee&gt;</strong> adalah elemen yang sudah usang; alternatif modern ditunjukkan di bawah.</div>
+
+            <!-- Modern CSS alternative (tidak usang) -->
+            <div style="margin-top:8px; overflow:hidden;">
+              <div class="marquee-alt" aria-hidden="true">Alternatif modern: Iqram Garage — booking test drive sekarang • servis & custom tune tersedia • hubungi kami untuk detail</div>
+            </div>
+          </div>
+
+        </div>
+
+        <aside class="car-card" aria-label="Kartu mobil unggulan">
+          <div class="car-photo" role="img" aria-label="Contoh mobil sport Iqram Garage"></div>
+          <h4>Ferrari Concept X</h4>
+          <p class="note">Unit demo — foto hanya ilustrasi (ganti dengan gambar asli showroom).</p>
+        </aside>
+      </div>
+
+      <!-- KOLEKSI: TABEL -->
+      <section id="koleksi" aria-labelledby="koleksi-title">
+        <h3 id="koleksi-title">Daftar Mobil Sport Unggulan</h3>
+        <table aria-describedby="table-desc">
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Tahun</th>
+              <th>Harga (IDR)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ferrari Concept X</td>
+              <td>2024</td>
+              <td class="price">Rp 11.500.000.000</td>
+            </tr>
+            <tr>
+              <td>Lamborghini Aventis</td>
+              <td>2023</td>
+              <td class="price">Rp 9.200.000.000</td>
+            </tr>
+            <tr>
+              <td>Porsche Turbo S</td>
+              <td>2024</td>
+              <td class="price">Rp 5.800.000.000</td>
+            </tr>
+            <tr>
+              <td>Aston Martin Veloce</td>
+              <td>2022</td>
+              <td class="price">Rp 4.350.000.000</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p id="table-desc" class="explain">
+          <strong>Penjelasan (Tabel):</strong> Tabel menyajikan data terstruktur—mudah dibaca dan diakses. Properti <code>border-collapse</code> membuat tampilan lebih rapi dan konsisten antar-sel.
+        </p>
+      </section>
+
+      <!-- MULTIMEDIA: AUDIO & VIDEO -->
+      <section id="multimedia" aria-labelledby="multimedia-title">
+        <h3 id="multimedia-title">Audio & Video (Demo)</h3>
+
+        <div class="card-grid">
+          <!-- AUDIO -->
+          <div>
+            <h4>Audio Background (Demo)</h4>
+            <!-- Jika Anda ingin memutar file lokal, ganti src dengan path file: "audio/musik.mp3" -->
+            <audio controls preload="none" aria-label="Pemutar audio demo">
+              <source src="audio/music.mp3" type="audio/mpeg">
+              <!-- Jika sumber eksternal tidak tersedia, minta pengguna mengganti src dengan berkas lokal. -->
+              Browser Anda tidak mendukung elemen audio. Silakan gunakan file .mp3 lokal: <code>audio/demo.mp3</code>
+            </audio>
+
+            <p class="explain">
+              <strong>Penjelasan (Audio):</strong> Elemen <code>&lt;audio controls&gt;</code> menyediakan pemutar bawaan (play/pause/volume). Gunakan atribut <code>preload</code> untuk mengontrol apakah browser mengunduh file otomatis.
+            </p>
+          </div>
+
+          <!-- VIDEO -->
+          <div>
+            <h4>Video Promosi (Demo)</h4>
+            <!-- Jika ingin pakai file lokal, ganti src pada <source> atau gunakan file .mp4 -->
+            <video controls width="100%" height="auto" aria-label="Video promosi Iqram Garage" poster="https://via.placeholder.com/640x360?text=Promo+Video+Iqram+Garage">
+              <source src="video/mobil.mp4" type="video/mp4">
+              Browser Anda tidak mendukung elemen video. Silakan gunakan file <code>video/promo.mp4</code>.
+            </video>
+
+            <p class="explain">
+              <strong>Penjelasan (Video):</strong> Elemen <code>&lt;video controls&gt;</code> menampilkan video langsung di halaman—berguna untuk promosi produk. Atribut <code>poster</code> menampilkan gambar sebelum video diputar.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- IFRAME -->
+      <section id="lokasi" aria-labelledby="lokasi-title">
+        <h3 id="lokasi-title">Lokasi Showroom & Video YouTube (Iframe)</h3>
+
+        <div class="card-grid">
+          <!-- YOUTUBE IFRAME -->
+          <div>
+            <h4>Video YouTube (Embedded)</h4>
+            <!-- Ganti VIDEO_ID dengan ID video YouTube yang relevan, contohnya: dQw4w9WgXcQ -->
+            <div style="position:relative;padding-top:56.25%; overflow:hidden; border-radius:8px;">
+              <iframe
+                src="https://www.youtube.com/embed/VIDEO_ID"
+                title="Video promosi Iqram Garage"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;">
+              </iframe>
+            </div>
+
+            <p class="explain">
+              <strong>Penjelasan (Iframe YouTube):</strong> <code>&lt;iframe&gt;</code> memungkinkan menyematkan konten dari situs lain (mis. YouTube). Pastikan sumber yang disematkan memiliki izin embed agar berjalan lancar.
+            </p>
+          </div>
+
+          <!-- GOOGLE MAPS IFRAME -->
+          <div>
+            <h4>Lokasi Showroom (Google Maps)</h4>
+            <!-- Contoh embed Google Maps — ganti src dengan embed link peta lokasi showroom Anda -->
+            <div style="position:relative;padding-top:56.25%; overflow:hidden; border-radius:8px;">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31616.0000000000!2d106.827153!3d-6.175110!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z0JrQsNC90YLQvtC70YzQvdC-0YHRgtC40L3QuNGP!5e0!3m2!1sid!2sid!4v0000000000000"
+                style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Peta lokasi Iqram Garage">
+              </iframe>
+            </div>
+
+            <p class="explain">
+              <strong>Penjelasan (Iframe Maps):</strong> Menyematkan peta memudahkan pengunjung mengetahui lokasi showroom. Perhatikan atribut <code>loading="lazy"</code> untuk meningkatkan performa halaman.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- KONTAK / NAVBAR ANCHORS -->
+      <section id="kontak" aria-labelledby="kontak-title">
+        <h3 id="kontak-title">Kontak & Informasi Tambahan</h3>
+
+        <div class="controls-row">
+          <div style="flex:1; min-width:220px;">
+            <p><strong>Iqram Garage</strong><br>
+            Jl. Contoh No.123, Kota Contoh — Jam buka: 09.00–18.00</p>
+
+            <p class="note">Untuk tugas: ganti semua placeholder (video, audio, gambar) dengan berkas atau link asli showroom Anda sebelum diserahkan.</p>
+          </div>
+
+          <div style="min-width:220px;">
+            <h4>Fungsi Elemen Navigasi (Navbar)</h4>
+            <p class="explain">
+              Navbar membantu pengunjung berpindah cepat ke bagian halaman (anchor links). Struktur <code>&lt;nav&gt;</code> menyediakan konteks semantik dan meningkatkan aksesibilitas.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        &copy; <span id="year"></span> Iqram Garage — Halaman demo untuk Tugas HTML Lanjutan.
+        <div class="note">Semua elemen sudah disertai penjelasan singkat sesuai instruksi tugas.</div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Isi tahun otomatis
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Tips: jika instructor meminta, Anda dapat mengganti src video/audio/iframe dengan file lokal atau link final.
+  </script>
+</body>
+</html>
